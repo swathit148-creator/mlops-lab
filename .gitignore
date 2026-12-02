@@ -5,3 +5,7 @@ __pycache__/
 hello.txt
 downloaded.txt
 s3.json
+data/raw/
+data/processed/
+models/
+.env
